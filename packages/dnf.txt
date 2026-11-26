@@ -1,0 +1,30 @@
+# Core CLI & DevOps Workstation Packages (Fedora Linux)
+# Installed via: sudo dnf install -y $(grep -vE '^\s*(#|$)' packages/dnf.txt)
+git
+zsh
+tmux
+neovim
+alacritty
+btop
+fastfetch
+ripgrep
+fd-find
+bat
+fzf
+eza
+jq
+wl-clipboard
+podman
+python3
+python3-pip
+pipx
+ShellCheck
+ddcutil
+i2c-tools
+wireguard-tools
+fail2ban
+fail2ban-firewalld
+gocryptfs
+mat2
+duf
+glow

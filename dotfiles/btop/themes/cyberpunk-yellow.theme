@@ -1,0 +1,95 @@
+# ==============================================================================
+# btop++ Theme: Cyberpunk 2077 High-Visibility Yellow HUD (cyberpunk-yellow)
+# Palette: Promo Yellow (#fcee0a), Deep Cyber Cyan (#005066), Obsidian (#0a0c10),
+#          Crimson Accent (#c70039), Dark Teal (#003847)
+# ==============================================================================
+
+# Main background
+theme[main_bg]="#fcee0a"
+
+# Main text color
+theme[main_fg]="#0a0c10"
+
+# Title color for boxes
+theme[title]="#005066"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#c70039"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#005066"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#fcee0a"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#b5aa00"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#005066"
+
+# Background color of the percentage meters
+theme[meter_bg]="#d9cc00"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#005066"
+
+# Cpu box outline color
+theme[cpu_box]="#005066"
+
+# Memory/disks box outline color
+theme[mem_box]="#0a0c10"
+
+# Net up/down box outline color
+theme[net_box]="#c70039"
+
+# Processes box outline color
+theme[proc_box]="#005066"
+
+# Box divider line and small boxes line color
+theme[div_line]="#005066"
+
+# Temperature graph colors
+theme[temp_start]="#007a99"
+theme[temp_mid]="#005066"
+theme[temp_end]="#c70039"
+
+# CPU graph colors
+theme[cpu_start]="#007a99"
+theme[cpu_mid]="#005066"
+theme[cpu_end]="#c70039"
+
+# Mem/Disk free meter
+theme[free_start]="#007a99"
+theme[free_mid]="#005066"
+theme[free_end]="#003847"
+
+# Mem/Disk cached meter
+theme[cached_start]="#7a0026"
+theme[cached_mid]="#a30033"
+theme[cached_end]="#c70039"
+
+# Mem/Disk available meter
+theme[available_start]="#005066"
+theme[available_mid]="#003847"
+theme[available_end]="#0a0c10"
+
+# Mem/Disk used meter
+theme[used_start]="#007a99"
+theme[used_mid]="#005066"
+theme[used_end]="#c70039"
+
+# Download graph colors
+theme[download_start]="#007a99"
+theme[download_mid]="#005066"
+theme[download_end]="#0a0c10"
+
+# Upload graph colors
+theme[upload_start]="#005066"
+theme[upload_mid]="#990033"
+theme[upload_end]="#c70039"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#007a99"
+theme[process_mid]="#005066"
+theme[process_end]="#c70039"

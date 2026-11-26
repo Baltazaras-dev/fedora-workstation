@@ -1,0 +1,7 @@
+# Privacy & Security Flatpaks (Flathub)
+# Installed via user Flatpak: flatpak install --user -y flathub <app>
+io.gitlab.librewolf-community
+org.keepassxc.KeePassXC
+com.github.tchx84.Flatseal
+org.torproject.torbrowser-launcher
+fr.romainvigier.MetadataCleaner

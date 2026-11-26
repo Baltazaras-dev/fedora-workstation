@@ -1,0 +1,13 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/cyberpunk-neon.toml"
+]
+[window]
+opacity = 0.88
+blur = true
+padding = { x = 12, y = 10 }
+dynamic_title = true
+
+[font]
+size = 10.5
+normal = { family = "Fira Code", style = "Regular" }

@@ -1,0 +1,9 @@
+# Hardened OpenSSH drop-in template -> /etc/ssh/sshd_config.d/10-hardened.conf
+# Replace YOUR_USERNAME before installing, and ensure your Ed25519 key is in ~/.ssh/authorized_keys first!
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no
+AllowUsers YOUR_USERNAME
+AllowTcpForwarding local
+GatewayPorts no
+X11Forwarding no

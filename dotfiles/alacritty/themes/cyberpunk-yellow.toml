@@ -1,0 +1,38 @@
+# ==============================================================================
+# Theme: Cyberpunk 2077 Yellow Screen (Alacritty)
+# Palette: Deep Cyan-Blue Typography on High-Voltage Electric Yellow
+# ==============================================================================
+
+[colors.primary]
+background = "#fcee0a" # High-Voltage Cyberpunk Yellow
+foreground = "#005066" # Deep Cyan-Blue (WCAG AAA contrast against yellow)
+
+[colors.cursor]
+text   = "#fcee0a"
+cursor = "#005066"
+
+[colors.selection]
+text       = "#fcee0a"
+background = "#005066"
+
+# Normal terminal ANSI colors
+[colors.normal]
+black   = "#005066" # Deep Obsidian Teal
+red     = "#ff003c" # Arasaka Crimson
+green   = "#00a03c" # Biotech Neon Green
+yellow  = "#b49600" # Night City Amber
+blue    = "#0064c8" # Militech Cobalt
+magenta = "#b400d2" # Braindance Violet
+cyan    = "#0096b4" # Kiroshi Cyan
+white   = "#ffffff" # Pure White
+
+ # Bright / Intense terminal ANSI colors
+[colors.bright]
+black   = "#003c4e" # Deeper Obsidian Teal
+red     = "#ff325f" # Intense Red
+green   = "#00c850" # Intense Green
+yellow  = "#d2b400" # Intense Amber
+blue    = "#008cff" # Intense Blue
+magenta = "#dc00ff" # Intense Violet
+cyan    = "#00c8e6" # Intense Cyan
+white   = "#ffffff"

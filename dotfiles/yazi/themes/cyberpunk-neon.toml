@@ -1,0 +1,63 @@
+# Cyberpunk Neon Theme for Yazi
+# baltazaras@devops-f44
+
+[mgr]
+cwd = { fg = "#00e5ff", bold = true }
+hovered = { fg = "#0a0c10", bg = "#00e5ff", bold = true }
+preview_hovered = { underline = true }
+find_keyword = { fg = "#fcee0a", bold = true }
+find_position = { fg = "#ff0055", normal = true }
+marker_copied = { fg = "#fcee0a", bg = "#fcee0a" }
+marker_cut = { fg = "#ff0055", bg = "#ff0055" }
+marker_marked = { fg = "#00e5ff", bg = "#00e5ff" }
+marker_selected = { fg = "#00e5ff", bg = "#00e5ff" }
+tab_active = { fg = "#0a0c10", bg = "#00e5ff", bold = true }
+tab_inactive = { fg = "#6b7280", bg = "#0a0c10" }
+tab_width = 1
+count_copied = { fg = "#0a0c10", bg = "#fcee0a" }
+count_cut = { fg = "#0a0c10", bg = "#ff0055" }
+count_selected = { fg = "#0a0c10", bg = "#00e5ff" }
+border_symbol = "│"
+border_style = { fg = "#005066" }
+
+[status]
+separator_open = ""
+separator_close = ""
+separator_style = { fg = "#005066", bg = "#005066" }
+mode_normal = { fg = "#0a0c10", bg = "#00e5ff", bold = true }
+mode_select = { fg = "#0a0c10", bg = "#fcee0a", bold = true }
+mode_unset = { fg = "#0a0c10", bg = "#ff0055", bold = true }
+progress_label = { fg = "#ffffff", bold = true }
+progress_normal = { fg = "#00e5ff", bg = "#005066" }
+progress_error = { fg = "#ff0055", bg = "#005066" }
+permissions_t = { fg = "#00e5ff" }
+permissions_r = { fg = "#fcee0a" }
+permissions_w = { fg = "#ff0055" }
+permissions_x = { fg = "#00ff9f" }
+permissions_s = { fg = "#6b7280" }
+
+[input]
+border = { fg = "#00e5ff" }
+title = { fg = "#00e5ff" }
+value = { fg = "#ffffff" }
+selected = { bg = "#005066" }
+
+[select]
+border = { fg = "#00e5ff" }
+active = { fg = "#ff0055", bold = true }
+inactive = { fg = "#ffffff" }
+
+[which]
+mask = { bg = "#0a0c10" }
+cand = { fg = "#00e5ff" }
+rest = { fg = "#6b7280" }
+desc = { fg = "#ff0055" }
+separator = "  "
+separator_style = { fg = "#005066" }
+
+[help]
+on = { fg = "#00e5ff" }
+run = { fg = "#ff0055" }
+desc = { fg = "#ffffff" }
+hovered = { bg = "#005066", bold = true }
+footer = { fg = "#0a0c10", bg = "#00e5ff" }

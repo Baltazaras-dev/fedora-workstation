@@ -1,0 +1,4 @@
+# Isolated Global Python Dev Toolchain (pipx)
+uv
+ruff
+pytest
