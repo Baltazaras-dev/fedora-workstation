@@ -1,0 +1,30 @@
+[global]
+    font = Fira Code 10
+    width = 340
+    height = (0, 140)
+    origin = top-right
+    offset = (14, 48)
+    corner_radius = 8
+    frame_width = 2
+    frame_color = "#00f0ff"
+    separator_color = frame
+    padding = 10
+    horizontal_padding = 12
+    transparency = 10
+    timeout = 5
+
+[urgency_low]
+    background = "#090a14e8"
+    foreground = "#a8c7dc"
+    frame_color = "#2b3252"
+
+[urgency_normal]
+    background = "#090a14ee"
+    foreground = "#e6f7ff"
+    frame_color = "#00f0ff"
+
+[urgency_critical]
+    background = "#1a0918f2"
+    foreground = "#ff66cc"
+    frame_color = "#ff00aa"
+    timeout = 0

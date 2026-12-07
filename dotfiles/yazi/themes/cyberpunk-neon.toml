@@ -1,63 +1,62 @@
-# Cyberpunk Neon Theme for Yazi
-# baltazaras@devops-f44
+# Night City Obsidian-Quartz Luxury Theme for Yazi
 
 [mgr]
 cwd = { fg = "#00e5ff", bold = true }
-hovered = { fg = "#0a0c10", bg = "#00e5ff", bold = true }
+hovered = { fg = "#040712", bg = "#00e5ff", bold = true }
 preview_hovered = { underline = true }
-find_keyword = { fg = "#fcee0a", bold = true }
-find_position = { fg = "#ff0055", normal = true }
-marker_copied = { fg = "#fcee0a", bg = "#fcee0a" }
-marker_cut = { fg = "#ff0055", bg = "#ff0055" }
+find_keyword = { fg = "#c084fc", bold = true }
+find_position = { fg = "#ff006e", normal = true }
+marker_copied = { fg = "#a855f7", bg = "#a855f7" }
+marker_cut = { fg = "#ff006e", bg = "#ff006e" }
 marker_marked = { fg = "#00e5ff", bg = "#00e5ff" }
-marker_selected = { fg = "#00e5ff", bg = "#00e5ff" }
-tab_active = { fg = "#0a0c10", bg = "#00e5ff", bold = true }
-tab_inactive = { fg = "#6b7280", bg = "#0a0c10" }
+marker_selected = { fg = "#00ff9d", bg = "#00ff9d" }
+tab_active = { fg = "#040712", bg = "#00e5ff", bold = true }
+tab_inactive = { fg = "#607894", bg = "#040712" }
 tab_width = 1
-count_copied = { fg = "#0a0c10", bg = "#fcee0a" }
-count_cut = { fg = "#0a0c10", bg = "#ff0055" }
-count_selected = { fg = "#0a0c10", bg = "#00e5ff" }
+count_copied = { fg = "#ffffff", bg = "#a855f7" }
+count_cut = { fg = "#ffffff", bg = "#ff006e" }
+count_selected = { fg = "#040712", bg = "#00e5ff" }
 border_symbol = "│"
-border_style = { fg = "#005066" }
+border_style = { fg = "#172338" }
 
 [status]
 separator_open = ""
 separator_close = ""
-separator_style = { fg = "#005066", bg = "#005066" }
-mode_normal = { fg = "#0a0c10", bg = "#00e5ff", bold = true }
-mode_select = { fg = "#0a0c10", bg = "#fcee0a", bold = true }
-mode_unset = { fg = "#0a0c10", bg = "#ff0055", bold = true }
-progress_label = { fg = "#ffffff", bold = true }
-progress_normal = { fg = "#00e5ff", bg = "#005066" }
-progress_error = { fg = "#ff0055", bg = "#005066" }
+separator_style = { fg = "#0c1426", bg = "#0c1426" }
+mode_normal = { fg = "#040712", bg = "#00e5ff", bold = true }
+mode_select = { fg = "#ffffff", bg = "#a855f7", bold = true }
+mode_unset = { fg = "#ffffff", bg = "#ff006e", bold = true }
+progress_label = { fg = "#f1f7ff", bold = true }
+progress_normal = { fg = "#00e5ff", bg = "#0c1426" }
+progress_error = { fg = "#ff006e", bg = "#0c1426" }
 permissions_t = { fg = "#00e5ff" }
-permissions_r = { fg = "#fcee0a" }
-permissions_w = { fg = "#ff0055" }
-permissions_x = { fg = "#00ff9f" }
-permissions_s = { fg = "#6b7280" }
+permissions_r = { fg = "#c084fc" }
+permissions_w = { fg = "#ff006e" }
+permissions_x = { fg = "#00ff9d" }
+permissions_s = { fg = "#607894" }
 
 [input]
 border = { fg = "#00e5ff" }
 title = { fg = "#00e5ff" }
-value = { fg = "#ffffff" }
-selected = { bg = "#005066" }
+value = { fg = "#f1f7ff" }
+selected = { bg = "#172338" }
 
 [select]
 border = { fg = "#00e5ff" }
-active = { fg = "#ff0055", bold = true }
-inactive = { fg = "#ffffff" }
+active = { fg = "#ff006e", bold = true }
+inactive = { fg = "#f1f7ff" }
 
 [which]
-mask = { bg = "#0a0c10" }
+mask = { bg = "#040712" }
 cand = { fg = "#00e5ff" }
-rest = { fg = "#6b7280" }
-desc = { fg = "#ff0055" }
+rest = { fg = "#607894" }
+desc = { fg = "#c084fc" }
 separator = "  "
-separator_style = { fg = "#005066" }
+separator_style = { fg = "#172338" }
 
 [help]
 on = { fg = "#00e5ff" }
-run = { fg = "#ff0055" }
-desc = { fg = "#ffffff" }
-hovered = { bg = "#005066", bold = true }
-footer = { fg = "#0a0c10", bg = "#00e5ff" }
+run = { fg = "#ff006e" }
+desc = { fg = "#f1f7ff" }
+hovered = { bg = "#172338", bold = true }
+footer = { fg = "#040712", bg = "#00e5ff" }

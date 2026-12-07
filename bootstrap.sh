@@ -59,7 +59,9 @@ install_dotfiles() {
         "${HOME}/.config/yazi/themes" \
         "${HOME}/.config/fastfetch" \
         "${HOME}/.config/nvim/colors" \
-        "${HOME}/.config/Code/User"
+        "${HOME}/.config/Code/User" \
+        "${HOME}/.config/dunst" \
+        "${HOME}/.config/hypr"
 
     run_cmd cp "${REPO_ROOT}/dotfiles/zsh/.zshrc" "${HOME}/.zshrc"
     run_cmd cp "${REPO_ROOT}/dotfiles/alacritty/alacritty.toml" "${HOME}/.config/alacritty/alacritty.toml"
@@ -78,6 +80,8 @@ install_dotfiles() {
     run_cmd cp "${REPO_ROOT}"/dotfiles/nvim/colors/*.lua "${HOME}/.config/nvim/colors/"
     run_cmd cp "${REPO_ROOT}/dotfiles/vscode/settings.json" "${HOME}/.config/Code/User/settings.json"
     run_cmd cp "${REPO_ROOT}/dotfiles/vscode/code-flags.conf" "${HOME}/.config/code-flags.conf"
+    run_cmd cp "${REPO_ROOT}/dotfiles/dunst/dunstrc" "${HOME}/.config/dunst/dunstrc"
+    run_cmd cp "${REPO_ROOT}/dotfiles/hypr/hypridle.conf" "${HOME}/.config/hypr/hypridle.conf"
 }
 
 install_browsers() {

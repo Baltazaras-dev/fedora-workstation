@@ -1,38 +1,37 @@
 # ==============================================================================
-# Theme: Cyberpunk 2077 Dark Neon HUD (Alacritty)
-# Palette: High-Voltage Yellow & Kiroshi Cyan over Obsidian Glass
+# Theme: Night City Obsidian-Quartz Luxury (Alacritty)
+# Palette: Deep Obsidian (#040712), Ice White (#f1f7ff), Electric Cyan (#00e5ff),
+#          Deep Violet (#a855f7), Velvet Magenta (#ff006e), Emerald (#00ff9d)
 # ==============================================================================
 
 [colors.primary]
-background = "#0a0b10" # Obsidian Deep Space
-foreground = "#fcee0a" # High-Voltage Cyberpunk Yellow
+background = "#040712"
+foreground = "#f1f7ff"
 
 [colors.cursor]
-text   = "#0a0b10"
-cursor = "#00f0ff" # Kiroshi Neon Cyan
+text   = "#040712"
+cursor = "#00e5ff"
 
 [colors.selection]
-text       = "#0a0b10"
-background = "#00f0ff" # Neon Cyan Laser Selection
+text       = "#040712"
+background = "#00e5ff"
 
-# Normal terminal ANSI colors
 [colors.normal]
-black   = "#1b1f2b" # Cyber Carbon
-red     = "#ff003c" # Arasaka Crimson
-green   = "#00ff9f" # Biotech Neon Green
-yellow  = "#fcee0a" # Night City Amber / Yellow
-blue    = "#0077ff" # Militech Cobalt
-magenta = "#d600ff" # Braindance Violet
-cyan    = "#00f0ff" # Kiroshi Cyan
-white   = "#e0e6ed" # Soft Holo White
+black   = "#0c1426"
+red     = "#ff2a6d"
+green   = "#00ff9d"
+yellow  = "#f5c451"
+blue    = "#38bdf8"
+magenta = "#a855f7"
+cyan    = "#00e5ff"
+white   = "#d8e6f7"
 
-# Bright / Intense terminal ANSI colors
 [colors.bright]
-black   = "#404555" # Light Carbon
-red     = "#ff3366" # Intense Crimson
-green   = "#33ffb3" # Intense Biotech Green
-yellow  = "#fff133" # Hyper Yellow
-blue    = "#3399ff" # Intense Blue
-magenta = "#e033ff" # Hyper Violet
-cyan    = "#33f3ff" # Hyper Cyan
-white   = "#ffffff" # Pure White
+black   = "#556a86"
+red     = "#ff5c8a"
+green   = "#4dffb8"
+yellow  = "#fde08d"
+blue    = "#7dd3fc"
+magenta = "#e879f9"
+cyan    = "#7ee8ff"
+white   = "#ffffff"

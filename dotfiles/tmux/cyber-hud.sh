@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==============================================================================
 # Script: cyber-hud.sh
-# Purpose: Lightweight telemetry provider for tmux status bar on fedora-workstation
+# Purpose: Lightweight telemetry provider for tmux status bar on devops-f45
 # ==============================================================================
 set -euo pipefail
 
