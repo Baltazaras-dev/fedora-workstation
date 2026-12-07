@@ -11,6 +11,11 @@ COMPLETION_WAITING_DOTS="true"
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting fzf)
 if [[ -r "$ZSH/oh-my-zsh.sh" ]]; then
     source "$ZSH/oh-my-zsh.sh"
+else
+    [[ -r /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh ]] && \
+        source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+    [[ -r /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && \
+        source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 fi
 
 export PATH="$HOME/.local/bin:$PATH"

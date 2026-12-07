@@ -52,7 +52,11 @@ run_cmd sysctl --system
 
 echo "=== 3. Enabling security-only automatic updates (reboot=never) ==="
 run_cmd install -m 0644 "${SCRIPT_DIR}/dnf/automatic.conf" /etc/dnf/automatic.conf
-run_cmd systemctl enable --now dnf5-automatic.timer
+if systemctl list-unit-files dnf5-automatic.timer >/dev/null 2>&1; then
+    run_cmd systemctl enable --now dnf5-automatic.timer
+else
+    echo "WARN: dnf5-automatic.timer not found (install dnf5-plugin-automatic); skipping timer enable."
+fi
 
 echo "=== 4. Masking passim.service (LAN P2P cache on 0.0.0.0:27500) ==="
 if systemctl list-unit-files passim.service >/dev/null 2>&1; then
