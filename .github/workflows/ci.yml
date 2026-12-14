@@ -13,14 +13,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install ruff
-        run: pip install ruff
+      - name: Install ruff and pytest
+        run: pip install ruff pytest
       - name: Run zero-leak PII & secret audit
         run: python3 scripts/audit_leaks.py .
       - name: Run ShellCheck on all shell scripts
         run: shellcheck -S warning bootstrap.sh hardening/apply-host-hardening.sh hardening/sandbox-flatpaks.sh dotfiles/tmux/cyber-hud.sh
-      - name: Run Ruff on audit script
-        run: ruff check scripts
+      - name: Run Ruff on Python scripts and tests
+        run: ruff check scripts tests
+      - name: Run QA unit tests
+        run: pytest -q tests
       - name: Dry-run bootstrap in isolated temporary HOME
         run: |
           TMPHOME="$(mktemp -d)"
