@@ -1,0 +1,59 @@
+# ==============================================================================
+# btop++ Theme: Obsidian & Amber Sanctuary (obsidian-amber)
+# Palette: Obsidian Canvas (#0b0d12), Warm Bone (#ede9e0), Sodium Amber (#e5a94c),
+#          Twilight Amethyst (#9d7cd8), Calm Sage (#6ec49c), Baltic Slate (#7aa2c4),
+#          Muted Rose (#d95b7a)
+# ==============================================================================
+
+theme[main_bg]="#0b0d12"
+theme[main_fg]="#ede9e0"
+theme[title]="#e5a94c"
+theme[hi_fg]="#e5a94c"
+theme[selected_bg]="#9d7cd8"
+theme[selected_fg]="#0b0d12"
+theme[inactive_fg]="#8b93a6"
+theme[graph_text]="#b7b3a8"
+theme[meter_bg]="#171b26"
+theme[proc_misc]="#7aa2c4"
+
+theme[cpu_box]="#e5a94c"
+theme[mem_box]="#9d7cd8"
+theme[net_box]="#7aa2c4"
+theme[proc_box]="#6ec49c"
+theme[div_line]="#262b38"
+
+theme[temp_start]="#6ec49c"
+theme[temp_mid]="#e5a94c"
+theme[temp_end]="#d95b7a"
+
+theme[cpu_start]="#7aa2c4"
+theme[cpu_mid]="#e5a94c"
+theme[cpu_end]="#d95b7a"
+
+theme[free_start]="#171b26"
+theme[free_mid]="#5a7b99"
+theme[free_end]="#7aa2c4"
+
+theme[cached_start]="#2b2140"
+theme[cached_mid]="#7357a8"
+theme[cached_end]="#9d7cd8"
+
+theme[available_start]="#1a382c"
+theme[available_mid]="#478f6f"
+theme[available_end]="#6ec49c"
+
+theme[used_start]="#7aa2c4"
+theme[used_mid]="#e5a94c"
+theme[used_end]="#d95b7a"
+
+theme[download_start]="#1a382c"
+theme[download_mid]="#6ec49c"
+theme[download_end]="#7aa2c4"
+
+theme[upload_start]="#382230"
+theme[upload_mid]="#9d7cd8"
+theme[upload_end]="#d95b7a"
+
+theme[process_start]="#6ec49c"
+theme[process_mid]="#e5a94c"
+theme[process_end]="#d95b7a"

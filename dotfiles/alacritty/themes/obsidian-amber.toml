@@ -1,0 +1,38 @@
+# ==============================================================================
+# Theme: Obsidian & Amber Sanctuary (Alacritty)
+# Palette: Obsidian Canvas (#0b0d12), Warm Bone (#ede9e0), Sodium Amber (#e5a94c),
+#          Antique Brass (#d4a65a), Twilight Amethyst (#9d7cd8), Calm Sage (#6ec49c),
+#          Baltic Slate (#7aa2c4), Muted Rose (#d95b7a)
+# ==============================================================================
+
+[colors.primary]
+background = "#0b0d12"
+foreground = "#ede9e0"
+
+[colors.cursor]
+text   = "#0b0d12"
+cursor = "#e5a94c"
+
+[colors.selection]
+text       = "#ede9e0"
+background = "#262b38"
+
+[colors.normal]
+black   = "#10131b"
+red     = "#d95b7a"
+green   = "#6ec49c"
+yellow  = "#e5a94c"
+blue    = "#7aa2c4"
+magenta = "#9d7cd8"
+cyan    = "#6ec49c"
+white   = "#b7b3a8"
+
+[colors.bright]
+black   = "#8b93a6"
+red     = "#e47b95"
+green   = "#8ad4b2"
+yellow  = "#d4a65a"
+blue    = "#98bad6"
+magenta = "#b69ae5"
+cyan    = "#8ad4b2"
+white   = "#ede9e0"

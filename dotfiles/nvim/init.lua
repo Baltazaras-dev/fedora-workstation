@@ -455,14 +455,16 @@ do
     },
   }
 
-  -- Load the Cyberpunk theme matching the active desktop suite
-  local current_theme = "cyberpunk-neon"
+  -- Load the theme matching the active desktop suite (default: obsidian-amber)
+  local current_theme = "obsidian-amber"
   local ok, handle = pcall(io.popen, "kreadconfig6 --file kdeglobals --group General --key ColorScheme 2>/dev/null")
   if ok and handle then
     local res = handle:read("*a")
     handle:close()
     if res and res:match("Yellow") then
       current_theme = "cyberpunk-yellow"
+    elseif res and res:match("ObsidianAmber") then
+      current_theme = "obsidian-amber"
     end
   end
   vim.cmd.colorscheme(current_theme)

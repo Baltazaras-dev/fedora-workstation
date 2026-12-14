@@ -1,6 +1,6 @@
 [general]
 import = [
-    "~/.config/alacritty/themes/cyberpunk-neon.toml"
+    "~/.config/alacritty/themes/obsidian-amber.toml"
 ]
 [window]
 opacity = 0.88

@@ -1,0 +1,62 @@
+# Obsidian & Amber Sanctuary Theme for Yazi
+
+[mgr]
+cwd = { fg = "#e5a94c", bold = true }
+hovered = { fg = "#0b0d12", bg = "#e5a94c", bold = true }
+preview_hovered = { underline = true }
+find_keyword = { fg = "#9d7cd8", bold = true }
+find_position = { fg = "#d95b7a", normal = true }
+marker_copied = { fg = "#9d7cd8", bg = "#9d7cd8" }
+marker_cut = { fg = "#d95b7a", bg = "#d95b7a" }
+marker_marked = { fg = "#7aa2c4", bg = "#7aa2c4" }
+marker_selected = { fg = "#6ec49c", bg = "#6ec49c" }
+tab_active = { fg = "#0b0d12", bg = "#e5a94c", bold = true }
+tab_inactive = { fg = "#8b93a6", bg = "#0b0d12" }
+tab_width = 1
+count_copied = { fg = "#0b0d12", bg = "#9d7cd8" }
+count_cut = { fg = "#0b0d12", bg = "#d95b7a" }
+count_selected = { fg = "#0b0d12", bg = "#6ec49c" }
+border_symbol = "│"
+border_style = { fg = "#262b38" }
+
+[status]
+separator_open = ""
+separator_close = ""
+separator_style = { fg = "#10131b", bg = "#10131b" }
+mode_normal = { fg = "#0b0d12", bg = "#e5a94c", bold = true }
+mode_select = { fg = "#0b0d12", bg = "#9d7cd8", bold = true }
+mode_unset = { fg = "#0b0d12", bg = "#d95b7a", bold = true }
+progress_label = { fg = "#ede9e0", bold = true }
+progress_normal = { fg = "#6ec49c", bg = "#10131b" }
+progress_error = { fg = "#d95b7a", bg = "#10131b" }
+permissions_t = { fg = "#7aa2c4" }
+permissions_r = { fg = "#9d7cd8" }
+permissions_w = { fg = "#d95b7a" }
+permissions_x = { fg = "#6ec49c" }
+permissions_s = { fg = "#8b93a6" }
+
+[input]
+border = { fg = "#e5a94c" }
+title = { fg = "#e5a94c" }
+value = { fg = "#ede9e0" }
+selected = { bg = "#171b26" }
+
+[select]
+border = { fg = "#e5a94c" }
+active = { fg = "#e5a94c", bold = true }
+inactive = { fg = "#ede9e0" }
+
+[which]
+mask = { bg = "#0b0d12" }
+cand = { fg = "#e5a94c" }
+rest = { fg = "#8b93a6" }
+desc = { fg = "#9d7cd8" }
+separator = "  "
+separator_style = { fg = "#262b38" }
+
+[help]
+on = { fg = "#e5a94c" }
+run = { fg = "#9d7cd8" }
+desc = { fg = "#ede9e0" }
+hovered = { bg = "#171b26", bold = true }
+footer = { fg = "#0b0d12", bg = "#e5a94c" }

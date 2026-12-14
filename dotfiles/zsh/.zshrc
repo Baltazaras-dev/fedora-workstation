@@ -29,12 +29,12 @@ if command -v eza >/dev/null 2>&1; then
 fi
 alias hud="fastfetch"
 
-# FZF Neon Palette & Ergonomics
+# FZF Obsidian & Amber Palette & Ergonomics
 export FZF_DEFAULT_OPTS=" \
---color=bg+:#12151c,bg:#0a0c10,spinner:#fcee0a,hl:#00e5ff \
---color=fg:#ffffff,header:#ff0055,info:#fcee0a,pointer:#fcee0a \
---color=marker:#00ff9f,fg+:#ffffff,prompt:#00e5ff,hl+:#fcee0a \
---color=border:#005066 \
+--color=bg+:#171b26,bg:#0b0d12,spinner:#e5a94c,hl:#9d7cd8 \
+--color=fg:#ede9e0,header:#d95b7a,info:#d4a65a,pointer:#e5a94c \
+--color=marker:#6ec49c,fg+:#ede9e0,prompt:#e5a94c,hl+:#e5a94c \
+--color=border:#262b38 \
 --border=rounded \
 --layout=reverse \
 --inline-info \
