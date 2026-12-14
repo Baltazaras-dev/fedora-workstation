@@ -240,6 +240,7 @@ do
   -- vim.keymap.set("n", "<C-S-j>", "<C-w>J", { desc = "Move window to the lower" })
   -- vim.keymap.set("n", "<C-S-k>", "<C-w>K", { desc = "Move window to the upper" })
   -- Save and run current Python script in a bottom terminal split
+  local py_term_win, py_term_buf
   vim.keymap.set('n', '<F5>', function()
   if vim.bo.filetype == 'python' then
     vim.cmd('write')
@@ -255,7 +256,7 @@ do
     end
 
     -- Atidaryti naują 12 eilučių langą apačioje ir paleisti skriptą
-    vim.cmd('botright 12split | terminal python3 ' .. vim.fn.expand('%:p'))
+    vim.cmd('botright 12split | terminal python3 ' .. vim.fn.shellescape(vim.fn.expand('%:p')))
 
     -- Išsaugoti naujo buferio ir lango ID
     py_term_buf = vim.api.nvim_get_current_buf()

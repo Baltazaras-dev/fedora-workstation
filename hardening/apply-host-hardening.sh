@@ -65,10 +65,15 @@ fi
 
 echo "=== 5. Tightening FedoraWorkstation firewalld zone ==="
 if command -v firewall-cmd >/dev/null 2>&1 && systemctl is-active --quiet firewalld; then
-    run_cmd firewall-cmd --permanent --zone=FedoraWorkstation \
-        --remove-port=1025-65535/tcp --remove-port=1025-65535/udp
-    run_cmd firewall-cmd --permanent --zone=FedoraWorkstation \
-        --remove-service=samba-client
+    if firewall-cmd --permanent --zone=FedoraWorkstation --query-port=1025-65535/tcp >/dev/null 2>&1; then
+        run_cmd firewall-cmd --permanent --zone=FedoraWorkstation --remove-port=1025-65535/tcp
+    fi
+    if firewall-cmd --permanent --zone=FedoraWorkstation --query-port=1025-65535/udp >/dev/null 2>&1; then
+        run_cmd firewall-cmd --permanent --zone=FedoraWorkstation --remove-port=1025-65535/udp
+    fi
+    if firewall-cmd --permanent --zone=FedoraWorkstation --query-service=samba-client >/dev/null 2>&1; then
+        run_cmd firewall-cmd --permanent --zone=FedoraWorkstation --remove-service=samba-client
+    fi
     if [[ -n "${ALLOW_WG_PORT}" ]]; then
         run_cmd firewall-cmd --permanent --zone=FedoraWorkstation \
             --add-port="${ALLOW_WG_PORT}/udp"
